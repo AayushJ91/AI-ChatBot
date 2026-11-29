@@ -13,6 +13,7 @@ app.add_middleware(
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "https://ai-chat-bot-azure-chi.vercel.app",
+        "https://aayush-ai-chat-bot.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
