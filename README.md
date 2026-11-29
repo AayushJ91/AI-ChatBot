@@ -2,7 +2,7 @@
 
 A full-stack AI ChatBot web application built with **FastAPI**, **React 19**, **MongoDB Atlas**, and an **OpenAI-compatible LLM API** (configured for Groq, swappable with Ollama or any OpenAI-compatible provider via environment variables).
 
-- **Live Frontend (Vercel):** https://ai-chat-bot-azure-chi.vercel.app
+- **Live Frontend (Vercel):** https://aayush-ai-chat-bot.vercel.app
 - **Live Backend API (Render):** https://ai-chatbot-f9dh.onrender.com
 
 ---
