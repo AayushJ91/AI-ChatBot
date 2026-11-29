@@ -1,8 +1,9 @@
 // Match the current browser host (localhost vs 127.0.0.1) so SameSite=Lax cookies always attach
 const defaultHost =
   typeof window !== "undefined" ? window.location.hostname : "127.0.0.1";
-const API_BASE_URL =
-  import.meta.env.VITE_API_URL || `http://${defaultHost}:8000`;
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL || `http://${defaultHost}:8000`
+).replace(/\/+$/, "");
 
 async function handleResponse(res) {
   if (!res.ok) {
