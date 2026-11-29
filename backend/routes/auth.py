@@ -15,8 +15,8 @@ def _set_auth_cookie(response: Response, user_id: str) -> None:
         key=COOKIE_NAME,
         value=token,
         httponly=True,
-        samesite="lax",
-        secure=False,  # Set True in production behind HTTPS
+        samesite="none",
+        secure=True,  # Set True in production behind HTTPS
         max_age=COOKIE_MAX_AGE,
         path="/",
     )
